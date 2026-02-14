@@ -1,2 +1,4 @@
 .env
 documind/backend/.env
+backend/.env
+**/__pycache__/
