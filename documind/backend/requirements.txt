@@ -1,39 +1,33 @@
-# ./backend/requirements.txt
-
+# Web Framework
 fastapi
 uvicorn[standard]
+python-multipart
+pydantic[email]
+python-dotenv
+
+# Database
 sqlalchemy
 alembic
 psycopg2-binary
 asyncpg
+
+# Object Storage
 boto3
+minio
 
 # PDF Processing
 pdfplumber
 
-# AI / Vector DB
+# AI / LLM
+anthropic
+
+# Embeddings & Vector DB
 langchain
 langchain-community
-langchain-huggingface
+langchain-text-splitters
 langchain-pinecone
 sentence-transformers
 pinecone
 
-# Local LLM libraries
-torch
-transformers
-accelerate
-
-# Utilities
-python-dotenv
-python-multipart
-pydantic[email]
-minio
-langchain
-sentence-transformers
-pinecone-client
+# Caching
 redis
-openai
-tiktoken
-langchain-openai
-langchain-pinecone
